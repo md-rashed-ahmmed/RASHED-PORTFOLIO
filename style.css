@@ -452,3 +452,17 @@ button {
     display: block;
   }
 }
+
+.contact-whatsapp {
+  display: inline-block;
+  margin-top: 8px;
+  color: #25D366;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.contact-whatsapp:hover {
+  color: #1ebe5d;
+  text-decoration: underline;
+}
