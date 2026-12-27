@@ -230,6 +230,70 @@
       <div class="container experience-inner reveal"><div><p class="eyebrow">04 — EXPERIENCE</p><h2>Learning by doing.<br><span class="muted">Growing with every project.</span></h2></div><div class="experience-detail"><strong>Graphic Designer</strong><span>2 years of experience</span><p>Creating digital graphics, promotional posters and product-focused visuals while continuously developing my design skills.</p></div></div>
     </section>
 
+   
+    <!-- CUSTOMER REVIEWS -->
+    <section class="section container reviews-section" id="reviews">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 — CLIENT FEEDBACK</p>
+        <h2>What people<br><span class="muted">say about my work.</span></h2>
+      </div>
+
+      <div class="reviews-layout">
+        <div class="review-form-wrapper reveal">
+          <h3>Share your experience</h3>
+          <p class="body-copy">Your feedback means a lot to me.</p>
+
+          <form id="review-form">
+            <label for="review-name">Your Name</label>
+            <input
+              type="text"
+              id="review-name"
+              name="name"
+              placeholder="Enter your name"
+              minlength="2"
+              maxlength="50"
+              required
+            >
+
+            <label for="review-rating">Your Rating</label>
+            <select id="review-rating" name="rating" required>
+              <option value="">Select your rating</option>
+              <option value="5">★★★★★ — Excellent</option>
+              <option value="4">★★★★ — Very Good</option>
+              <option value="3">★★★ — Good</option>
+              <option value="2">★★ — Fair</option>
+              <option value="1">★ — Poor</option>
+            </select>
+
+            <label for="review-message">Your Review</label>
+            <textarea
+              id="review-message"
+              name="review"
+              placeholder="Write your experience..."
+              minlength="5"
+              maxlength="1000"
+              rows="5"
+              required
+            ></textarea>
+
+            <button type="submit" class="button button-primary" id="review-submit">
+              Submit Review ↗
+            </button>
+
+            <p id="review-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="reviews-display reveal">
+          <h3>Recent Reviews</h3>
+          <div id="reviews-list">
+            <p class="body-copy">Loading reviews...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END CUSTOMER REVIEWS -->
+
     <section class="section container contact-section" id="contact">
       <div class="contact-panel reveal">
         <p class="eyebrow">05 — GET IN TOUCH</p>
@@ -253,6 +317,7 @@
   </main>
 
   <footer class="footer container"><a class="logo" href="#home">PORT<span>FOLIO.</span></a><p>Designed with curiosity. © <span id="year"></span> MD RASHED AHMMED</p><a href="#home">Back to top ↑</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="script.js"></script>
 <a
   href="https://wa.me/8801634251278"
