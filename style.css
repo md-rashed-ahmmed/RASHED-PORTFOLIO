@@ -79,3 +79,160 @@
 .project-card {
   overflow: hidden;
 }
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+========================= */
+
+/* All screen sizes */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 440px;
+    margin: auto;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  /* Hero section */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-top: 45px;
+    padding-bottom: 55px;
+    gap: 35px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 9vw, 52px);
+    letter-spacing: -2px;
+    line-height: 1.05;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .hero-meta {
+    gap: 25px;
+    margin-top: 35px;
+  }
+
+  /* Profile image */
+  .hero-visual {
+    padding: 10px;
+  }
+
+  .visual-frame {
+    transform: none;
+  }
+
+  .profile-photo {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+  }
+
+  /* Section headings */
+  .section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .section-heading h2 {
+    font-size: 38px;
+  }
+
+  /* Services */
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  /* Poster gallery */
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .poster-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+  }
+
+  .project-card {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .project-info h3 {
+    font-size: 16px;
+  }
+
+  /* Experience */
+  .experience-inner {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact */
+  .contact-panel {
+    padding: 30px 20px;
+  }
+
+  .contact-panel h2 {
+    font-size: 48px;
+  }
+
+  /* Footer */
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* WhatsApp button */
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    right: 15px;
+    bottom: 15px;
+  }
+}
