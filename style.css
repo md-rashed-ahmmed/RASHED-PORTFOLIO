@@ -111,6 +111,17 @@ img {
 
 /* Mobile */
 @media (max-width: 640px) {
+ .whatsapp-float {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  right: 15px;
+  bottom: 15px;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
   body {
     overflow-x: hidden;
@@ -230,8 +241,8 @@ img {
 
   /* WhatsApp button */
   .whatsapp-float {
-    width: 52px;
-    height: 52px;
+    width: 50px;
+    height: 50px;
     right: 15px;
     bottom: 15px;
   }
