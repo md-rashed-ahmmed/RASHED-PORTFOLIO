@@ -419,3 +419,36 @@ button {
     padding: 24px 16px;
   }
 }
+
+/* WhatsApp mobile position fix */
+@media screen and (max-width: 640px) {
+  a.whatsapp-float {
+    position: fixed !important;
+    width: 48px !important;
+    height: 48px !important;
+
+    right: 12px !important;
+    bottom: 12px !important;
+
+    left: auto !important;
+    top: auto !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    transform: none !important;
+    z-index: 999999 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+  }
+
+  a.whatsapp-float svg {
+    width: 26px !important;
+    height: 26px !important;
+    display: block;
+  }
+}
