@@ -613,3 +613,67 @@ button {
     font-size: 19px;
   }
 }
+
+/* ================================
+   SOCIAL MEDIA ICONS
+================================ */
+
+.social-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.social-link {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
+  background: var(--panel2);
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.social-link svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.social-link.facebook {
+  color: #1877F2;
+}
+
+.social-link.instagram {
+  color: #E4405F;
+}
+
+.social-link.linkedin {
+  color: #0A66C2;
+}
+
+.social-link:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 640px) {
+  .social-links {
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .social-link {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+}
