@@ -34,8 +34,7 @@ document.querySelectorAll(".reveal").forEach((element) => observer.observe(eleme
 const SUPABASE_URL = "https://htqsuhzgnpjbsdueigsd.supabase.co";
 
 // এখানে নিজের Supabase Publishable Key বসাবে
-const SUPABASE_KEY = sb_publishable_zgi3prmmLuLaJ4NUI1PUpA_R9auw7cA
-
+const SUPABASE_KEY = "sb_publishable_zgi3prmmLuLaJ4NUI1PUpA_R9auw7cA";
 const reviewForm = document.getElementById("review-form");
 const reviewsList = document.getElementById("reviews-list");
 const reviewStatus = document.getElementById("review-status");
